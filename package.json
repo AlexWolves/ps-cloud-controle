@@ -1,0 +1,9 @@
+{
+  "name":"ps-cloud-controle",
+  "version":"1.0.0",
+  "private":true,
+  "description":"PS Cloud Controle - Personal Server",
+  "main":"server.js",
+  "scripts":{"start":"node server.js"},
+  "engines":{"node":">=22.5.0"}
+}
